@@ -80,6 +80,7 @@ $ ./mission.sh
 | [fran-taser](https://github.com/s0k1x/fran-taser) | HTML | ⭐ 0 | 2026-11-07 17:52 |
 | [IA-PRUEBA](https://github.com/s0k1x/IA-PRUEBA) | — | ⭐ 0 | 2026-10-31 07:52 |
 | [Juego-3D-](https://github.com/s0k1x/Juego-3D-) | JavaScript | ⭐ 0 | 2026-11-12 10:55 |
+| [Juego-3D-22425](https://github.com/s0k1x/Juego-3D-22425) | — | ⭐ 0 | 2026-12-02 13:23 |
 | [kreskolab](https://github.com/s0k1x/kreskolab) | CSS | ⭐ 1 | 2025-12-03 10:04 |
 | [Malaga-reventa](https://github.com/s0k1x/Malaga-reventa) | HTML | ⭐ 1 | 2026-10-10 16:01 |
 | [Neural-eXecution-Terminal-NXT27](https://github.com/s0k1x/Neural-eXecution-Terminal-NXT27) | HTML | ⭐ 0 | 2026-11-22 20:22 |
@@ -91,6 +92,7 @@ $ ./mission.sh
 | [s0k1x-skill](https://github.com/s0k1x/s0k1x-skill) | Python | ⭐ 0 | 2026-11-07 17:23 |
 | [s0k1x-toolkit-kali-linux](https://github.com/s0k1x/s0k1x-toolkit-kali-linux) | Shell | ⭐ 1 | 2026-11-07 17:45 |
 | [S0k1x-WEB](https://github.com/s0k1x/S0k1x-WEB) | JavaScript | ⭐ 0 | 2026-11-10 10:50 |
+| [SAFFSHGSSH](https://github.com/s0k1x/SAFFSHGSSH) | JavaScript | ⭐ 0 | 2026-12-02 22:23 |
 <!-- AUTO-GENERATED:END -->
 
 <div align="center">
@@ -102,7 +104,7 @@ $ ./mission.sh
 ## `04 / LIVE SYSTEM STATUS`
 
 <!-- STATUS:START -->
-> **Last profile update:** `2026-12-02 03:05 UTC` · **Public repositories scanned:** `18`
+> **Last profile update:** `2026-12-03 07:51 UTC` · **Public repositories scanned:** `20`
 <!-- STATUS:END -->
 
 <div align="center">
