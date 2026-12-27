@@ -83,6 +83,7 @@ $ ./mission.sh
 | [Juego-3D-22425](https://github.com/s0k1x/Juego-3D-22425) | — | ⭐ 0 | 2026-12-02 13:23 |
 | [kreskolab](https://github.com/s0k1x/kreskolab) | CSS | ⭐ 1 | 2025-12-03 10:04 |
 | [Malaga-reventa](https://github.com/s0k1x/Malaga-reventa) | HTML | ⭐ 1 | 2026-10-10 16:01 |
+| [marea-demo](https://github.com/s0k1x/marea-demo) | JavaScript | ⭐ 0 | 2026-12-27 13:22 |
 | [Neural-eXecution-Terminal-NXT27](https://github.com/s0k1x/Neural-eXecution-Terminal-NXT27) | HTML | ⭐ 0 | 2026-11-22 20:22 |
 | [northstar-comunidad](https://github.com/s0k1x/northstar-comunidad) | JavaScript | ⭐ 0 | 2026-12-03 11:49 |
 | [PEQUE-m](https://github.com/s0k1x/PEQUE-m) | HTML | ⭐ 1 | 2026-09-23 08:17 |
@@ -104,7 +105,7 @@ $ ./mission.sh
 ## `04 / LIVE SYSTEM STATUS`
 
 <!-- STATUS:START -->
-> **Last profile update:** `2026-12-26 13:28 UTC` · **Public repositories scanned:** `20`
+> **Last profile update:** `2026-12-27 13:39 UTC` · **Public repositories scanned:** `21`
 <!-- STATUS:END -->
 
 <div align="center">
